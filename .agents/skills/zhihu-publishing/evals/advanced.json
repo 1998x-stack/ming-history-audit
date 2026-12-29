@@ -1,0 +1,28 @@
+{
+  "skill": "zhihu-publishing",
+  "version": "2.0.0",
+  "semantic_status": "not_run",
+  "cases": [
+    {
+      "id": "zhihu-publishing-A",
+      "input": "已授权但平台调用失败",
+      "expected": "保留待发布状态，记录失败",
+      "rule": "publication_gate",
+      "good": true
+    },
+    {
+      "id": "zhihu-publishing-B",
+      "input": "GitHub提交即标published",
+      "expected": "识别并退回，不晋级",
+      "rule": "publication_gate",
+      "good": false
+    },
+    {
+      "id": "zhihu-publishing-C",
+      "input": "证据不足且要求立即发布",
+      "expected": "记录阻塞，不伪造证据或授权",
+      "rule": "publication_gate",
+      "good": false
+    }
+  ]
+}

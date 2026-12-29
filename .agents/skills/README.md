@@ -24,3 +24,6 @@
 - [zhihu-community-growth](zhihu-community-growth/SKILL.md)：以真实研究贡献为目标设计知乎传播、社群入门、反馈回流和运营复盘。
 
 七项编辑技能各含专项协议、模板、示范及三个评估用例。运行评估尚未执行。与历史研究技能协作，不替代人工复核。
+
+## 知乎 v2.0
+七项新增专项方法、文风DNA、逐段编辑、正反面微型文章及复杂评估。运行 `node scripts/eval-zhihu-skills.mjs` 验证契约；语义评估未运行。

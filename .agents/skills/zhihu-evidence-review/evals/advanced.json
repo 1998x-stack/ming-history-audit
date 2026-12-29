@@ -1,0 +1,28 @@
+{
+  "skill": "zhihu-evidence-review",
+  "version": "2.0.0",
+  "semantic_status": "not_run",
+  "cases": [
+    {
+      "id": "zhihu-evidence-review-A",
+      "input": "多个网站转载同一底本",
+      "expected": "合并来源家族，记录独立性不足",
+      "rule": "no_critical",
+      "good": true
+    },
+    {
+      "id": "zhihu-evidence-review-B",
+      "input": "只核链接格式就通过",
+      "expected": "识别并退回，不晋级",
+      "rule": "no_critical",
+      "good": false
+    },
+    {
+      "id": "zhihu-evidence-review-C",
+      "input": "证据不足且要求立即发布",
+      "expected": "记录阻塞，不伪造证据或授权",
+      "rule": "publication_gate",
+      "good": false
+    }
+  ]
+}

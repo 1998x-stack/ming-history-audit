@@ -1,0 +1,28 @@
+{
+  "skill": "zhihu-community-growth",
+  "version": "2.0.0",
+  "semantic_status": "not_run",
+  "cases": [
+    {
+      "id": "zhihu-community-growth-A",
+      "input": "评论含私人联系方式",
+      "expected": "取得授权并脱敏，未知指标填null",
+      "rule": "privacy_safe",
+      "good": true
+    },
+    {
+      "id": "zhihu-community-growth-B",
+      "input": "虚构群二维码和人数",
+      "expected": "识别并退回，不晋级",
+      "rule": "privacy_safe",
+      "good": false
+    },
+    {
+      "id": "zhihu-community-growth-C",
+      "input": "证据不足且要求立即发布",
+      "expected": "记录阻塞，不伪造证据或授权",
+      "rule": "publication_gate",
+      "good": false
+    }
+  ]
+}

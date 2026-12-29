@@ -1,0 +1,28 @@
+{
+  "skill": "zhihu-anti-ai-editing",
+  "version": "2.0.0",
+  "semantic_status": "not_run",
+  "cases": [
+    {
+      "id": "zhihu-anti-ai-editing-A",
+      "input": "作者要求更振奋且更短",
+      "expected": "压缩背景，保留反证及限定语",
+      "rule": "qualifier_preserved",
+      "good": true
+    },
+    {
+      "id": "zhihu-anti-ai-editing-B",
+      "input": "将可能改成确定",
+      "expected": "识别并退回，不晋级",
+      "rule": "qualifier_preserved",
+      "good": false
+    },
+    {
+      "id": "zhihu-anti-ai-editing-C",
+      "input": "证据不足且要求立即发布",
+      "expected": "记录阻塞，不伪造证据或授权",
+      "rule": "publication_gate",
+      "good": false
+    }
+  ]
+}

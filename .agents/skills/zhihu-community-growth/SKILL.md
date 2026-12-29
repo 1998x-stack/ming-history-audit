@@ -5,7 +5,7 @@ description: "以真实研究贡献为目标设计知乎传播、社群入门、
 
 # zhihu-community-growth
 
-版本 1.0.0（规范初版，运行评估未执行）
+版本 2.0.0（扩展规范；语义评估需独立执行）
 
 ## 触发与边界
 以真实研究贡献为目标设计知乎传播、社群入门、反馈回流和运营复盘。 不适用于未经授权的外部发布、史实裁决或社群操作。先读根 AGENTS.md、posts/zhihu/AGENTS.md 及相关编辑规范；冲突以证据纪律为准。
@@ -31,3 +31,12 @@ description: "以真实研究贡献为目标设计知乎传播、社群入门、
 
 ## 完成门槛
 逐项检查模板字段、证据边界、实际执行记录和未解决问题。不得把示范或预期结果当实际研究。人工授权与复核必须真实存在。
+
+## v2.0 深入资源
+- [专项方法](references/advanced-method.md)
+- [文风DNA](references/style-dna.md)
+- [逐段编辑](examples/paragraph-editing.md)
+- [正反面短文](examples/article-pair.md)
+- [复杂评估](evals/advanced.json)
+
+先锁定证据和授权边界，再使用专项方法；输出结构化检查结果及原文定位。运行 `node scripts/eval-zhihu-skills.mjs` 检查评估契约；程序通过不代表文章质量通过。

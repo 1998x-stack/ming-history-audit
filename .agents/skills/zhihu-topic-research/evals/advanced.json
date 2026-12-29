@@ -1,0 +1,28 @@
+{
+  "skill": "zhihu-topic-research",
+  "version": "2.0.0",
+  "semantic_status": "not_run",
+  "cases": [
+    {
+      "id": "zhihu-topic-research-A",
+      "input": "已有同题但新增史稿",
+      "expected": "复用编号，新增研究子任务",
+      "rule": "topic_unique",
+      "good": true
+    },
+    {
+      "id": "zhihu-topic-research-B",
+      "input": "从热门指控直接立项",
+      "expected": "识别并退回，不晋级",
+      "rule": "topic_unique",
+      "good": false
+    },
+    {
+      "id": "zhihu-topic-research-C",
+      "input": "证据不足且要求立即发布",
+      "expected": "记录阻塞，不伪造证据或授权",
+      "rule": "publication_gate",
+      "good": false
+    }
+  ]
+}

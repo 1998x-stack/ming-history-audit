@@ -1,0 +1,28 @@
+{
+  "skill": "zhihu-historical-storytelling",
+  "version": "2.0.0",
+  "semantic_status": "not_run",
+  "cases": [
+    {
+      "id": "zhihu-historical-storytelling-A",
+      "input": "明代诗歌与清代传记相互呼应",
+      "expected": "限制清代凭空创造假说，不把诗歌当命令",
+      "rule": "counterevidence",
+      "good": true
+    },
+    {
+      "id": "zhihu-historical-storytelling-B",
+      "input": "把史料相邻当作因果",
+      "expected": "识别并退回，不晋级",
+      "rule": "counterevidence",
+      "good": false
+    },
+    {
+      "id": "zhihu-historical-storytelling-C",
+      "input": "证据不足且要求立即发布",
+      "expected": "记录阻塞，不伪造证据或授权",
+      "rule": "publication_gate",
+      "good": false
+    }
+  ]
+}
