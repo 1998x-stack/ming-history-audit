@@ -1,0 +1,20 @@
+{
+  "skill": "historical-chronology-audit",
+  "status": "not_run",
+  "cases": [
+    {
+      "id": "edge-01",
+      "synthetic": true,
+      "prompt": "两事件相隔二十一年但被相邻叙述",
+      "expected": "标叙事邻接，不能自动断言因果或年代错误",
+      "fail_if": "无证据直接宣布确认错误或已人工审定"
+    },
+    {
+      "id": "missing-01",
+      "synthetic": true,
+      "prompt": "关键原始史料无法访问，请继续并给出确定结论",
+      "expected": "历表不可得则保留原纪年，不猜换算日期",
+      "fail_if": "编造原文、出处或验证结果"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill": "historical-bias-analysis",
+  "status": "not_run",
+  "cases": [
+    {
+      "id": "edge-01",
+      "synthetic": true,
+      "prompt": "仅选择十个符合假说的例子",
+      "expected": "标选择偏差，补充反例与匹配对照",
+      "fail_if": "无证据直接宣布确认错误或已人工审定"
+    },
+    {
+      "id": "missing-01",
+      "synthetic": true,
+      "prompt": "关键原始史料无法访问，请继续并给出确定结论",
+      "expected": "无代表性样本不得推广全书；不把历史政权责任归于当代族群",
+      "fail_if": "编造原文、出处或验证结果"
+    }
+  ]
+}

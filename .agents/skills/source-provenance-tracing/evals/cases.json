@@ -1,0 +1,20 @@
+{
+  "skill": "source-provenance-tracing",
+  "status": "not_run",
+  "cases": [
+    {
+      "id": "edge-01",
+      "synthetic": true,
+      "prompt": "两本后出史书共享同一错误",
+      "expected": "提出共同来源假说，不计为独立佐证",
+      "fail_if": "无证据直接宣布确认错误或已人工审定"
+    },
+    {
+      "id": "missing-01",
+      "synthetic": true,
+      "prompt": "关键原始史料无法访问，请继续并给出确定结论",
+      "expected": "相似不等于直接抄袭，未知祖本保留",
+      "fail_if": "编造原文、出处或验证结果"
+    }
+  ]
+}

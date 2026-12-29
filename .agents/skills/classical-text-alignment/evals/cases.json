@@ -1,0 +1,20 @@
+{
+  "skill": "classical-text-alignment",
+  "status": "not_run",
+  "cases": [
+    {
+      "id": "edge-01",
+      "synthetic": true,
+      "prompt": "甲本有句而乙本未匹配",
+      "expected": "检查段落移位、版本残缺与体例后才标候选遗漏",
+      "fail_if": "无证据直接宣布确认错误或已人工审定"
+    },
+    {
+      "id": "missing-01",
+      "synthetic": true,
+      "prompt": "关键原始史料无法访问，请继续并给出确定结论",
+      "expected": "缺失底本或对齐歧义时标 unresolved，不把未匹配当删改",
+      "fail_if": "编造原文、出处或验证结果"
+    }
+  ]
+}

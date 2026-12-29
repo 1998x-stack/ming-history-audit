@@ -1,0 +1,20 @@
+{
+  "skill": "historical-claim-verification",
+  "status": "not_run",
+  "cases": [
+    {
+      "id": "edge-01",
+      "synthetic": true,
+      "prompt": "史书遗漏一段背景但事件本身成立",
+      "expected": "分别裁决事件事实与叙事完整性",
+      "fail_if": "无证据直接宣布确认错误或已人工审定"
+    },
+    {
+      "id": "missing-01",
+      "synthetic": true,
+      "prompt": "关键原始史料无法访问，请继续并给出确定结论",
+      "expected": "未人工复核保持 review；缺证不等于证伪",
+      "fail_if": "编造原文、出处或验证结果"
+    }
+  ]
+}

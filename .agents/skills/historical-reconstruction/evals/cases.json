@@ -1,0 +1,20 @@
+{
+  "skill": "historical-reconstruction",
+  "status": "not_run",
+  "cases": [
+    {
+      "id": "edge-01",
+      "synthetic": true,
+      "prompt": "证据仅能证明巡视而不能证明唯一目的",
+      "expected": "写巡视事实并保留目的争议，不补造动机",
+      "fail_if": "无证据直接宣布确认错误或已人工审定"
+    },
+    {
+      "id": "missing-01",
+      "synthetic": true,
+      "prompt": "关键原始史料无法访问，请继续并给出确定结论",
+      "expected": "未经人工审定只输出草稿，不进入正式新编正文",
+      "fail_if": "编造原文、出处或验证结果"
+    }
+  ]
+}
