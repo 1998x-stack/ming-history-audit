@@ -1,0 +1,95 @@
+{
+  "run_id": "ZHIHU-002-20261229-01",
+  "input_commit": "fda2e54263b7bcdf544cd5afd7000c8e5161532e",
+  "execution": "single_assistant_guided",
+  "skills": [
+    {
+      "name": "historical-source-search",
+      "status": "partial",
+      "result": "读取16项登记与第二轮报告；本轮未重新访问外部原书"
+    },
+    {
+      "name": "classical-text-alignment",
+      "status": "partial",
+      "result": "复核档案四处差异；未运行字符对齐或影像校勘"
+    },
+    {
+      "name": "historical-chronology-audit",
+      "status": "partial",
+      "result": "乙卯至乙丑干支相隔10日；1376升官与追叙分离；未查历表"
+    },
+    {
+      "name": "source-provenance-tracing",
+      "status": "partial",
+      "result": "郑晓两书同作者，今言引诗；王稿与最终稿直接关系未证"
+    },
+    {
+      "name": "historical-anomaly-detection",
+      "status": "applied",
+      "result": "A03/A05缺句、A02叙事邻接；不自动判错"
+    },
+    {
+      "name": "historical-claim-verification",
+      "status": "partial",
+      "result": "按C01–C11映射，保持原案例裁决"
+    },
+    {
+      "name": "adversarial-history-review",
+      "status": "partial",
+      "result": "考虑正常节略、旧稿继承、双重任务；同一模型非独立复核"
+    },
+    {
+      "name": "historical-bias-analysis",
+      "status": "partial",
+      "result": "仅描述单案叙事效果；无匹配对照，不外推全书"
+    },
+    {
+      "name": "historical-reconstruction",
+      "status": "partial",
+      "result": "读取v0.2草稿；未晋级正式重修"
+    },
+    {
+      "name": "historical-research-publishing",
+      "status": "applied",
+      "result": "文末链接、限制、纠错入口；不代发"
+    },
+    {
+      "name": "zhihu-topic-research",
+      "status": "applied",
+      "result": "复用002；核心为缺句的来历，非重复宣言"
+    },
+    {
+      "name": "zhihu-manifesto-writing",
+      "status": "applied",
+      "result": "首段直接进入文本，结尾提供真实任务"
+    },
+    {
+      "name": "zhihu-historical-storytelling",
+      "status": "applied",
+      "result": "两道命令—跨传—诗—史稿—纪年纠错"
+    },
+    {
+      "name": "zhihu-anti-ai-editing",
+      "status": "partial",
+      "result": "正文采用具体叙事并保留限定语；无独立初稿对照"
+    },
+    {
+      "name": "zhihu-evidence-review",
+      "status": "partial",
+      "result": "档案内复核；外链、底本与独立审查待完成"
+    },
+    {
+      "name": "zhihu-publishing",
+      "status": "applied",
+      "result": "文章与登记表同步至editorial_review，授权为空"
+    },
+    {
+      "name": "zhihu-community-growth",
+      "status": "applied",
+      "result": "邀请补史稿、卷次原文；未创建群或采集数据"
+    }
+  ],
+  "benchmark_status": "not_run",
+  "human_review": null,
+  "publication_status": "editorial_review"
+}
