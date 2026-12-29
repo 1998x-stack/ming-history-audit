@@ -4,3 +4,6 @@ Run: `node scripts/historical-diff/run.mjs` (Node.js 18+, no dependencies). JSON
 
 ## v0.2.0
 Node 18+: `node scripts/historical-diff/run-v0.2.mjs`. Core executed in V8, Node wrapper not independently run. Existing v0.1 unchanged. Character bigram Dice and curated concept Dice weighted 0.65/0.35; concept rules are semantic proxy, not embeddings. Retrieval ranks local excerpts, then character alignment is available for selected pairs. Unique exact seed >=8 characters and reversed relative order flags reorder candidates; repeats and paraphrases can be missed. 24 explicit character mappings, code-point offsets, matrix cap 1M cells. Eight archived excerpts from ZHIHU-002 v1.2 and MHA-0001 at 60ea0ea675806a3e1f00f1d25af0d8fedaef1eb2, no new source access or image/rights clearance. Four provisional same-case development queries, not independent human-labeled benchmark; keep outside benchmarks/ until reviewed. HTML generated, escaping tested, browser rendering not inspected. No historical verdict change.
+
+## Studio
+[Historical Diff Studio v0.1](studio/README.md) — browser-only research workbench; local server instructions and test limitations.

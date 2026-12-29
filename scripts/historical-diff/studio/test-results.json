@@ -1,0 +1,25 @@
+{
+  "runtime": "V8 core and static checks",
+  "tests": [
+    "real distance",
+    "counts",
+    "retrieval",
+    "empty",
+    "oversize",
+    "invalid map",
+    "invalid weight",
+    "unicode evidence",
+    "move",
+    "meaningful variant",
+    "raw evidence",
+    "all source metadata",
+    "invalid offset",
+    "invalid min",
+    "app syntax",
+    "unique HTML IDs",
+    "static DOM references"
+  ],
+  "passed": 17,
+  "browser_e2e": "not_run",
+  "node_cli": "not_run"
+}
