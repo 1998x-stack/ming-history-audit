@@ -1,2 +1,2 @@
 # 研究工具
-未来存放可重复运行的检索、对齐、校验及数据验证脚本；当前无实现。
+[Historical Diff v0.1](historical-diff/README.md)：字符对齐原型与实验。

@@ -48,9 +48,9 @@
       "id": "ZHIHU-003",
       "title": "我们能不能给《明史》做一次 Git Diff？",
       "track": "技术",
-      "status": "idea",
-      "path": null,
-      "version": null,
+      "status": "editorial_review",
+      "path": "003-historical-git-diff.md",
+      "version": "1.0",
       "related_cases": [
         "MHA-0001"
       ],
@@ -59,7 +59,12 @@
       "approval": null,
       "published_at": null,
       "published_url": null,
-      "gate": "实际运行文本对齐并展示误报"
+      "gate": "原型实测完成；前篇外链、原书、Node CLI、人工复核及发布授权待核",
+      "previous_article_id": "ZHIHU-001",
+      "previous_article_url": "https://www.zhihu.com/question/2015341945363395272/answer/2032158599997297374",
+      "previous_article_link_source": "user_reported",
+      "previous_article_link_verified": false,
+      "previous_article_link_verified_at": null
     },
     {
       "id": "ZHIHU-004",
