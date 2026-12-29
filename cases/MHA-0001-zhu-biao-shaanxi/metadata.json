@@ -37,7 +37,8 @@
       "claim": "胡子祺奏议为1370年",
       "proposed_verdict": "disputed",
       "source_ids": [
-        "S03"
+        "S03",
+        "S07"
       ]
     },
     {
@@ -65,6 +66,42 @@
         "S02",
         "S03",
         "S04"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C08",
+      "claim": "1376年六月为升官条目而非奏议确年",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C09",
+      "claim": "明史其他篇章记秦王获罪背景",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C10",
+      "claim": "清代首次创造迁都叙事",
+      "proposed_verdict": "error_confirmed",
+      "source_ids": [
+        "S12",
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C11",
+      "claim": "九月至西安十一月返京",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S08",
+        "S09"
       ]
     }
   ],
@@ -116,12 +153,93 @@
       "status": "located",
       "accessed": "2026-12-29",
       "artifact_id": null
+    },
+    {
+      "source_id": "S07",
+      "title": "实录卷106 六月戊子",
+      "url": "https://www.shidianguji.com/book/LS0026/chapter/1k6q555fi836j",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S08",
+      "title": "实录卷212 九月癸巳",
+      "url": "https://www.shidianguji.com/book/LS0026/chapter/1k6q56p7inprm",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S09",
+      "title": "实录卷214 十一月庚戌",
+      "url": "https://www.shidianguji.com/book/LS0026/chapter/1k6q56pxgl1qi",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S10",
+      "title": "明史卷116 秦王传",
+      "url": "https://m.guwendao.net/guwen/bookv_d152cf1a6a2e.aspx",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S11",
+      "title": "明史卷3 太祖本纪",
+      "url": "https://www.hanyuguoxue.com/book/mingshi/3",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S12",
+      "title": "郑晓 今言卷4 第274条",
+      "url": "https://ctext.org/wiki.pl?chapter=497638&if=gb&remap=gb",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S13",
+      "title": "姚福 青溪暇笔",
+      "url": "https://www.shidianguji.com/book/HY6177/chapter/1lmjtt0d84rhn",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S14",
+      "title": "国朝献征录卷1 郑晓懿文太子传",
+      "url": "https://www.shidianguji.com/book/7520888942011351086/chapter/1l5zu1xvvwrw4",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S15",
+      "title": "王鸿绪明史稿卷131 胡子祺传",
+      "url": "https://www.shidianguji.com/book/NA03560/chapter/1m8gnamntpulw",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S16",
+      "title": "逊志斋集卷24",
+      "url": "https://www.shidianguji.com/zh/book/NGJ892412000001870220872/chapter/1lvw6du9jo3s6",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
     }
   ],
   "anomaly_ids": [
     "A03",
     "A05",
     "A02",
-    "A15"
+    "A15",
+    "A01"
   ]
 }

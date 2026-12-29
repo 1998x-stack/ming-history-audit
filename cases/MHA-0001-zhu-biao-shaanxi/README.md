@@ -16,3 +16,6 @@
 - [reconstruction](reconstruction.md)
 - [research-log](research-log.md)
 - [结构化元数据](metadata.json)
+
+## 第二轮更新（优先于第一轮摘要）
+[专项考证](round-02.md)：纠正1376年奏议误系；直接定位抵陕与返京实录；补入秦王传、郑晓、姚福及王鸿绪稿。整体仍待人工复核。
