@@ -1,0 +1,10 @@
+{
+  "runtime": "V8 JavaScript isolate, not Node CLI or browser",
+  "seed": 12345,
+  "differential_cases": 500,
+  "studio_checks": 17,
+  "old_ms": 384,
+  "new_mean_ms": 1.2,
+  "benchmark": "600 unique CJK characters, 300-character rotation, old once/new 20 times; wall clock coarse",
+  "browser": "not_run"
+}
