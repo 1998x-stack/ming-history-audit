@@ -51,6 +51,19 @@
 | [posts/](posts/) | 知乎等公众传播稿件 |
 | [reconstruction/](reconstruction/) | 新编明史及证据映射 |
 
+## 研究白皮书 v0.2
+
+- [研究愿景与学术定位](docs/raw/research-vision.md)
+- [历史审计研究方法论](docs/raw/research-methodology.md)
+- [历史异常分类与判定标准](docs/raw/historical-anomaly-taxonomy.md)
+- [史料语料库与版本登记白皮书](docs/raw/historical-corpus-registry.md)
+- [证据核验、裁决与复核协议](docs/raw/evidence-verification-protocol.md)
+- [AI Agent 技术架构与可重复研究设计](docs/raw/ai-agent-architecture.md)
+- [分阶段研究路线图与验收指标](docs/raw/research-roadmap.md)
+- [开放研究社区治理与传播规范](docs/raw/community-governance.md)
+
+十项研究技能见 [.agents/skills/README.md](.agents/skills/README.md)。异常分类采用 A01–A20，保留八个 family；异常不等于裁决。当前文档为设计草案，尚无真实案例评估。
+
 ## 如何参与
 
 欢迎历史学、计算机科学、工程技术、数字人文研究者及明史爱好者。贡献资格以研究兴趣、证据纪律与协作行为为准。
@@ -75,6 +88,6 @@
 
 ## 当前状态
 
-Bootstrap v0.1：基础设施建设阶段。尚无经过项目独立复核的历史裁决，不宣称已完成明史纠谬。
+Repository v0.2：研究白皮书与十项 Skills 初版已建立，进入规范审阅与试点准备阶段。尚无经过项目独立复核的历史裁决，不宣称已完成明史纠谬。
 
 **以证据为共同语言，以公开复核为研究纪律。**

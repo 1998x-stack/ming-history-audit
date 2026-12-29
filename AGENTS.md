@@ -44,3 +44,9 @@ docs/raw 保存基础设计文档，修改须记录理由；corpus 保存来源�
 
 ## 11. Stop and handoff
 当证据足够支持有限裁决、关键史料不可得或新增检索收益过低时停止。交付变更路径、实际验证、未解决事项、下一步建议。未经授权不启动无限循环或后台任务。
+
+## 12. v0.2 research specifications
+八份白皮书位于 docs/raw/；研究前按任务读取对应文档。异常采用 A01–A20 与 family，保留原有 verdict 和 workflow_status。来源登记区分 work_id/source_id/artifact_id/passage_id；未取得底本不得标 verified。执行 G1–G6 核验门槛，记录意图状态与竞争解释。系统性偏差研究预登记抽样与对照，不得将试点外推全书。任何规范与 Skill 冲突时以本文件证据纪律为准。
+
+## 13. Evaluation and release
+记录 run_id、输入版本、实际工具及失败。合成评估与真实历史基准分离；结构测试不等于史实核验。人工审定与发布授权必须真实存在。阶段晋级遵循 docs/raw/research-roadmap.md。不得虚报已执行的检索、评估或部署。
