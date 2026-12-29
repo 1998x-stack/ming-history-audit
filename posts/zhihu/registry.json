@@ -17,7 +17,10 @@
       "approval": null,
       "published_at": null,
       "published_url": null,
-      "gate": "已归档；待人工发布确认"
+      "gate": "已归档；待人工发布确认",
+      "reported_publication_url": "https://www.zhihu.com/question/2015341945363395272/answer/2032158599997297374",
+      "publication_link_source": "user_reported",
+      "publication_link_verified": false
     },
     {
       "id": "ZHIHU-002",

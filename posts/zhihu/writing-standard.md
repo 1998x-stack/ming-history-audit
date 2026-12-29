@@ -14,3 +14,6 @@
 
 ## 编辑检查
 逐段问：这段新增了什么？删去是否影响理解？是否可以换任何历史人物仍成立？删掉重复结论、空泛背景、机械排比和术语堆积。事实性错误回到研究档案修订；文风编辑不得静默改变证据含义。
+
+## v2.1 系列传播强制规范
+知乎文章须遵循 series-identity、opening-patterns、ending-patterns、community-recruitment、cross-linking-policy、publication-checklist 六份规范。前段自然引入 AI 打假、考证纠谬《明史》及重修目标，正文含 GitHub 与前篇真实知乎链接（首篇豁免），结尾给出具体贡献任务。不得牺牲反证、虚构经历或将差异直接认定为造假。发布门槛未满足须记录阻塞。

@@ -50,3 +50,6 @@ docs/raw 保存基础设计文档，修改须记录理由；corpus 保存来源�
 
 ## 13. Evaluation and release
 记录 run_id、输入版本、实际工具及失败。合成评估与真实历史基准分离；结构测试不等于史实核验。人工审定与发布授权必须真实存在。阶段晋级遵循 docs/raw/research-roadmap.md。不得虚报已执行的检索、评估或部署。
+
+## 14. Zhihu series editorial contract v2.1
+所有知乎稿件遵守 posts/zhihu/AGENTS.md 及其六份传播规范；使命、项目链接、前篇引用、具体贡献入口为必备项，证据纪律优先。

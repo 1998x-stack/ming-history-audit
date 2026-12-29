@@ -23,3 +23,6 @@
 - [zhihu-community-growth](../../.agents/skills/zhihu-community-growth/SKILL.md)：以真实研究贡献为目标设计知乎传播、社群入门、反馈回流和运营复盘。
 
 建议按选题→研究→写作→精修→证据审查→发布→社区反馈路由；按任务选择，不强制全链执行。研究缺口回到历史研究 Skills。评估用例尚未实际运行。
+
+## v2.1 系列传播强制规范
+知乎文章须遵循 series-identity、opening-patterns、ending-patterns、community-recruitment、cross-linking-policy、publication-checklist 六份规范。前段自然引入 AI 打假、考证纠谬《明史》及重修目标，正文含 GitHub 与前篇真实知乎链接（首篇豁免），结尾给出具体贡献任务。不得牺牲反证、虚构经历或将差异直接认定为造假。发布门槛未满足须记录阻塞。

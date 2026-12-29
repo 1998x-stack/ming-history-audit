@@ -1,6 +1,6 @@
 # 明史求真计划｜知乎编辑与运营中心
 
-版本 1.0 · 2026-12-29
+版本 2.1 · 2026-12-29
 
 ## 使命
 以有感染力的公共写作，将可复核的明史研究转化为公众参与的长期事业。知乎是传播入口，GitHub 是研究记录的权威来源。阅读量不是史实正确性的指标。
@@ -29,4 +29,12 @@
 每月记录实际阅读、收藏、有效史料线索、首次贡献者、通过复核的贡献、纠错耗时；没有数据记 null。优先观察有效线索与贡献质量，不以争议性标题换取流量。社区入口未建立前不得声称已开放。
 
 ## 当前状态
-ZHIHU-001 已归档，尚未发布知乎；其余选题均为计划。研究审定与文章发布是独立状态。根目录 AGENTS.md 及 docs/raw 的证据规范始终适用。
+ZHIHU-001 已归档，用户已提供知乎文章链接，平台回执及时间待核；ZHIHU-002 已完成 v1.1 编辑稿，其余选题见登记表。研究审定与文章发布是独立状态。根目录 AGENTS.md 及 docs/raw 的证据规范始终适用。
+
+## 系列传播规范 v2.1
+- [series-identity.md](series-identity.md)
+- [opening-patterns.md](opening-patterns.md)
+- [ending-patterns.md](ending-patterns.md)
+- [community-recruitment.md](community-recruitment.md)
+- [cross-linking-policy.md](cross-linking-policy.md)
+- [publication-checklist.md](publication-checklist.md)

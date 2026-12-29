@@ -5,7 +5,7 @@ description: "将真实历史案例转化为自然叙事、史料细读与思想
 
 # zhihu-historical-storytelling
 
-版本 2.0.0（扩展规范；语义评估需独立执行）
+版本 2.1.0（扩展规范；语义评估需独立执行）
 
 ## 触发与边界
 将真实历史案例转化为自然叙事、史料细读与思想推进。 不适用于未经授权的外部发布、史实裁决或社群操作。先读根 AGENTS.md、posts/zhihu/AGENTS.md 及相关编辑规范；冲突以证据纪律为准。
@@ -40,3 +40,8 @@ description: "将真实历史案例转化为自然叙事、史料细读与思想
 - [复杂评估](evals/advanced.json)
 
 先锁定证据和授权边界，再使用专项方法；输出结构化检查结果及原文定位。运行 `node scripts/eval-zhihu-skills.mjs` 检查评估契约；程序通过不代表文章质量通过。
+
+## v2.1 系列传播契约
+读取 [系列身份](../../../posts/zhihu/series-identity.md)、[开头](../../../posts/zhihu/opening-patterns.md)、[结尾](../../../posts/zhihu/ending-patterns.md)、[招募](../../../posts/zhihu/community-recruitment.md)、[链接](../../../posts/zhihu/cross-linking-policy.md)、[发布检查](../../../posts/zhihu/publication-checklist.md)。
+让史料、反证及认识变化推动叙事；开头接入系列，结尾落到真实未决问题。
+输出必备项检查及阻塞理由。回归场景：精修删除前篇链接或将未核链接标已验证，必须判失败；首篇无前篇链接不判失败。新增规则尚未独立语义评估。
