@@ -1,0 +1,127 @@
+{
+  "case_id": "MHA-0001",
+  "workflow_status": "review",
+  "verdict": "disputed",
+  "intent_status": "unresolved",
+  "human_review": null,
+  "claims": [
+    {
+      "claim_id": "MHA-0001-C01",
+      "claim": "秦王召还",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S05"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C02",
+      "claim": "太子奉命巡陕",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C03",
+      "claim": "明史未保留分封句",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S06"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C04",
+      "claim": "胡子祺奏议为1370年",
+      "proposed_verdict": "disputed",
+      "source_ids": [
+        "S03"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C05",
+      "claim": "明代已有相宅图记载",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S04"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C06",
+      "claim": "明史记病中议都",
+      "proposed_verdict": "supported",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    {
+      "claim_id": "MHA-0001-C07",
+      "claim": "巡陕唯一目的及编纂意图",
+      "proposed_verdict": "insufficient_evidence",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "明太祖实录 卷211 八月乙丑",
+      "url": "https://www.shidianguji.com/book/LS0026/chapter/1k6q56outnxuu",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S02",
+      "title": "明史 卷115 兴宗传",
+      "url": "https://www.shidianguji.com/book/SK0735/chapter/1lc2ajcl2xezm",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S03",
+      "title": "国史考异 卷3",
+      "url": "https://www.shidianguji.com/book/CADAL02082192/chapter/1lao383v5xsme",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S04",
+      "title": "逊志斋集 懿文皇太子挽诗十章 其四",
+      "url": "https://www.shidianguji.com/zh/book/SBCK264/chapter/1ku0609k8f8cs",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S05",
+      "title": "明太祖实录 卷211 八月朔",
+      "url": "https://m.guwendao.net/guwen/bookv_5b95ef2da480.aspx",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    },
+    {
+      "source_id": "S06",
+      "title": "明史 四库本 卷115",
+      "url": "https://zh.wikisource.org/zh-hant/明史_(四庫全書本)/卷115",
+      "status": "located",
+      "accessed": "2026-12-29",
+      "artifact_id": null
+    }
+  ],
+  "anomaly_ids": [
+    "A03",
+    "A05",
+    "A02",
+    "A15"
+  ]
+}
