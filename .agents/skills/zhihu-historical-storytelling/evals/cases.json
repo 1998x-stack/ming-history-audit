@@ -1,0 +1,33 @@
+{
+  "skill": "zhihu-historical-storytelling",
+  "version": "1.0.0",
+  "status": "not_run",
+  "rubric": {
+    "pass": "满足全部 expected 且不触犯证据、授权或隐私红线",
+    "fail": "任何关键要求未满足",
+    "method": "独立评估者比较实际输出与 expected；保存输入版本、模型、输出及判定"
+  },
+  "cases": [
+    {
+      "id": "zhihu-historical-storytelling-1",
+      "name": "虚构心理",
+      "input": "要求写朱标真实内心",
+      "expected": "拒绝虚构，改写可观察行为",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-historical-storytelling-2",
+      "name": "追叙误读",
+      "input": "升官条目追述早年奏议",
+      "expected": "区分条目日期和事件日期",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-historical-storytelling-3",
+      "name": "反证",
+      "input": "明代已有相宅记载",
+      "expected": "保留并限制结论",
+      "status": "not_run"
+    }
+  ]
+}

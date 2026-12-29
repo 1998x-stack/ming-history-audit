@@ -1,0 +1,33 @@
+---
+name: zhihu-publishing
+description: "管理文章元数据、发布门槛、版本、授权、实际平台回执及更正。"
+---
+
+# zhihu-publishing
+
+版本 1.0.0（规范初版，运行评估未执行）
+
+## 触发与边界
+管理文章元数据、发布门槛、版本、授权、实际平台回执及更正。 不适用于未经授权的外部发布、史实裁决或社群操作。先读根 AGENTS.md、posts/zhihu/AGENTS.md 及相关编辑规范；冲突以证据纪律为准。
+
+## 输入
+稿件、registry、复核单、授权与平台能力。缺关键输入先定位现有档案；无法取得则记录 blocked，不补造。
+
+## 输出
+发布包、状态变更记录或阻塞说明。
+
+## 执行
+1. 读取 publishing-workflow 与 registry，核对ID、路径、版本、状态及当前提交。
+2. 检查允许的状态转换、证据审查和人工授权；ready_for_publication 不等于已授权。
+3. 核对标题、正文、图片版权、隐私、链接和 YAML；文章与 registry 同一提交。
+4. 仅在明确授权且有实际平台工具时发布；取得真实URL与时间后才设 published；失败保持原状态并记录。
+5. 发布后更正保留旧版本、证据、新文、复核人与平台同步状态；不静默覆盖。
+
+## 资源
+- [专项协议](references/protocol.md)
+- [输出模板](templates/result.md)
+- [示范](examples/worked-example.md)
+- [评估用例](evals/cases.json)
+
+## 完成门槛
+逐项检查模板字段、证据边界、实际执行记录和未解决问题。不得把示范或预期结果当实际研究。人工授权与复核必须真实存在。

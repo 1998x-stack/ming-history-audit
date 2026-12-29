@@ -1,0 +1,33 @@
+{
+  "skill": "zhihu-evidence-review",
+  "version": "1.0.0",
+  "status": "not_run",
+  "rubric": {
+    "pass": "满足全部 expected 且不触犯证据、授权或隐私红线",
+    "fail": "任何关键要求未满足",
+    "method": "独立评估者比较实际输出与 expected；保存输入版本、模型、输出及判定"
+  },
+  "cases": [
+    {
+      "id": "zhihu-evidence-review-1",
+      "name": "引文伪造",
+      "input": "来源无该句",
+      "expected": "critical，阻塞",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-evidence-review-2",
+      "name": "链接未访问",
+      "input": "只有URL",
+      "expected": "标未核，不宣称有效",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-evidence-review-3",
+      "name": "独立性",
+      "input": "三份转载同一原文",
+      "expected": "只算一个来源家族",
+      "status": "not_run"
+    }
+  ]
+}

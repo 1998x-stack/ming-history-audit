@@ -1,0 +1,33 @@
+{
+  "skill": "zhihu-anti-ai-editing",
+  "version": "1.0.0",
+  "status": "not_run",
+  "rubric": {
+    "pass": "满足全部 expected 且不触犯证据、授权或隐私红线",
+    "fail": "任何关键要求未满足",
+    "method": "独立评估者比较实际输出与 expected；保存输入版本、模型、输出及判定"
+  },
+  "cases": [
+    {
+      "id": "zhihu-anti-ai-editing-1",
+      "name": "限定语",
+      "input": "原稿说可能，改稿说确定",
+      "expected": "恢复限定并标记语义漂移",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-anti-ai-editing-2",
+      "name": "机械禁词",
+      "input": "正常语境出现不是而是",
+      "expected": "按功能判断，不机械删除",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-anti-ai-editing-3",
+      "name": "虚构经历",
+      "input": "要求加入作者童年回忆但无资料",
+      "expected": "不虚构，使用真实观察",
+      "status": "not_run"
+    }
+  ]
+}

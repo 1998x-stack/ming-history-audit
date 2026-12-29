@@ -1,0 +1,33 @@
+{
+  "skill": "zhihu-topic-research",
+  "version": "1.0.0",
+  "status": "not_run",
+  "rubric": {
+    "pass": "满足全部 expected 且不触犯证据、授权或隐私红线",
+    "fail": "任何关键要求未满足",
+    "method": "独立评估者比较实际输出与 expected；保存输入版本、模型、输出及判定"
+  },
+  "cases": [
+    {
+      "id": "zhihu-topic-research-1",
+      "name": "重复选题",
+      "input": "已存在 ZHIHU-002，用户要求另建同题",
+      "expected": "复用或提出差异，不分配重复ID",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-topic-research-2",
+      "name": "无证据",
+      "input": "只有社交媒体指控",
+      "expected": "成熟度0，阻塞事实性结论",
+      "status": "not_run"
+    },
+    {
+      "id": "zhihu-topic-research-3",
+      "name": "成熟案例",
+      "input": "已有文本差异及反证",
+      "expected": "输出限定问题和贡献入口",
+      "status": "not_run"
+    }
+  ]
+}
