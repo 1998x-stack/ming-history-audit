@@ -1,0 +1,34 @@
+[
+  {
+    "id": "S01",
+    "relevant": [
+      "S02"
+    ],
+    "task": "parallel"
+  },
+  {
+    "id": "S02",
+    "relevant": [
+      "S01"
+    ],
+    "task": "parallel"
+  },
+  {
+    "id": "S02b",
+    "relevant": [
+      "S16",
+      "S13",
+      "S15"
+    ],
+    "task": "theme"
+  },
+  {
+    "id": "S13",
+    "relevant": [
+      "S02b",
+      "S16",
+      "S15"
+    ],
+    "task": "theme"
+  }
+]

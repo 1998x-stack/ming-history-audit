@@ -1,0 +1,784 @@
+{
+  "version": "0.2.0",
+  "original": {
+    "a": "天下山川，惟秦中号为险固。向命汝弟分封其地，已十数年，汝可一游，以省观风俗，慰劳秦民。",
+    "b": "天下山川，惟秦地号为险固。汝往，以省观风俗，慰劳秦父老子弟。"
+  },
+  "alignment": {
+    "distance": 20,
+    "ops": [
+      {
+        "op": "equal",
+        "a": "天",
+        "b": "天",
+        "ai": 0,
+        "bi": 0
+      },
+      {
+        "op": "equal",
+        "a": "下",
+        "b": "下",
+        "ai": 1,
+        "bi": 1
+      },
+      {
+        "op": "equal",
+        "a": "山",
+        "b": "山",
+        "ai": 2,
+        "bi": 2
+      },
+      {
+        "op": "equal",
+        "a": "川",
+        "b": "川",
+        "ai": 3,
+        "bi": 3
+      },
+      {
+        "op": "equal",
+        "a": "惟",
+        "b": "惟",
+        "ai": 5,
+        "bi": 5
+      },
+      {
+        "op": "equal",
+        "a": "秦",
+        "b": "秦",
+        "ai": 6,
+        "bi": 6
+      },
+      {
+        "op": "replace",
+        "a": "中",
+        "b": "地",
+        "ai": 7,
+        "bi": 7
+      },
+      {
+        "op": "equal",
+        "a": "号",
+        "b": "号",
+        "ai": 8,
+        "bi": 8
+      },
+      {
+        "op": "equal",
+        "a": "为",
+        "b": "为",
+        "ai": 9,
+        "bi": 9
+      },
+      {
+        "op": "equal",
+        "a": "险",
+        "b": "险",
+        "ai": 10,
+        "bi": 10
+      },
+      {
+        "op": "equal",
+        "a": "固",
+        "b": "固",
+        "ai": 11,
+        "bi": 11
+      },
+      {
+        "op": "delete",
+        "a": "向",
+        "b": "",
+        "ai": 13,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "命",
+        "b": "",
+        "ai": 14,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "汝",
+        "b": "",
+        "ai": 15,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "弟",
+        "b": "",
+        "ai": 16,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "分",
+        "b": "",
+        "ai": 17,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "封",
+        "b": "",
+        "ai": 18,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "其",
+        "b": "",
+        "ai": 19,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "地",
+        "b": "",
+        "ai": 20,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "已",
+        "b": "",
+        "ai": 22,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "十",
+        "b": "",
+        "ai": 23,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "数",
+        "b": "",
+        "ai": 24,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "年",
+        "b": "",
+        "ai": 25,
+        "bi": null
+      },
+      {
+        "op": "equal",
+        "a": "汝",
+        "b": "汝",
+        "ai": 27,
+        "bi": 13
+      },
+      {
+        "op": "delete",
+        "a": "可",
+        "b": "",
+        "ai": 28,
+        "bi": null
+      },
+      {
+        "op": "delete",
+        "a": "一",
+        "b": "",
+        "ai": 29,
+        "bi": null
+      },
+      {
+        "op": "replace",
+        "a": "游",
+        "b": "往",
+        "ai": 30,
+        "bi": 14
+      },
+      {
+        "op": "equal",
+        "a": "以",
+        "b": "以",
+        "ai": 32,
+        "bi": 16
+      },
+      {
+        "op": "equal",
+        "a": "省",
+        "b": "省",
+        "ai": 33,
+        "bi": 17
+      },
+      {
+        "op": "equal",
+        "a": "观",
+        "b": "观",
+        "ai": 34,
+        "bi": 18
+      },
+      {
+        "op": "equal",
+        "a": "风",
+        "b": "风",
+        "ai": 35,
+        "bi": 19
+      },
+      {
+        "op": "equal",
+        "a": "俗",
+        "b": "俗",
+        "ai": 36,
+        "bi": 20
+      },
+      {
+        "op": "equal",
+        "a": "慰",
+        "b": "慰",
+        "ai": 38,
+        "bi": 22
+      },
+      {
+        "op": "equal",
+        "a": "劳",
+        "b": "劳",
+        "ai": 39,
+        "bi": 23
+      },
+      {
+        "op": "equal",
+        "a": "秦",
+        "b": "秦",
+        "ai": 40,
+        "bi": 24
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "父",
+        "ai": null,
+        "bi": 25
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "老",
+        "ai": null,
+        "bi": 26
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "子",
+        "ai": null,
+        "bi": 27
+      },
+      {
+        "op": "replace",
+        "a": "民",
+        "b": "弟",
+        "ai": 41,
+        "bi": 28
+      }
+    ]
+  },
+  "retrieval": [
+    {
+      "query": "S01",
+      "relevant": [
+        "S02"
+      ],
+      "task": "parallel",
+      "lexical": [
+        {
+          "id": "S02",
+          "lexical": 0.5084745762711864,
+          "semantic": 0.8,
+          "score": 0.5084745762711864
+        },
+        {
+          "id": "S13",
+          "lexical": 0.03773584905660377,
+          "semantic": 0.5714285714285714,
+          "score": 0.03773584905660377
+        },
+        {
+          "id": "S02b",
+          "lexical": 0,
+          "semantic": 0.3333333333333333,
+          "score": 0
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        },
+        {
+          "id": "S10",
+          "lexical": 0,
+          "semantic": 0.8571428571428571,
+          "score": 0
+        },
+        {
+          "id": "S15",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        },
+        {
+          "id": "S16",
+          "lexical": 0,
+          "semantic": 0.3333333333333333,
+          "score": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "S02",
+          "lexical": 0.5084745762711864,
+          "semantic": 0.8,
+          "score": 0.6105084745762712
+        },
+        {
+          "id": "S10",
+          "lexical": 0,
+          "semantic": 0.8571428571428571,
+          "score": 0.3
+        },
+        {
+          "id": "S13",
+          "lexical": 0.03773584905660377,
+          "semantic": 0.5714285714285714,
+          "score": 0.22452830188679243
+        },
+        {
+          "id": "S02b",
+          "lexical": 0,
+          "semantic": 0.3333333333333333,
+          "score": 0.11666666666666665
+        },
+        {
+          "id": "S16",
+          "lexical": 0,
+          "semantic": 0.3333333333333333,
+          "score": 0.11666666666666665
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        },
+        {
+          "id": "S15",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "query": "S02",
+      "relevant": [
+        "S01"
+      ],
+      "task": "parallel",
+      "lexical": [
+        {
+          "id": "S01",
+          "lexical": 0.5084745762711864,
+          "semantic": 0.8,
+          "score": 0.5084745762711864
+        },
+        {
+          "id": "S16",
+          "lexical": 0.046511627906976744,
+          "semantic": 0.4,
+          "score": 0.046511627906976744
+        },
+        {
+          "id": "S02b",
+          "lexical": 0,
+          "semantic": 0.4,
+          "score": 0
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        },
+        {
+          "id": "S10",
+          "lexical": 0,
+          "semantic": 0.6666666666666666,
+          "score": 0
+        },
+        {
+          "id": "S13",
+          "lexical": 0,
+          "semantic": 0.6666666666666666,
+          "score": 0
+        },
+        {
+          "id": "S15",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "S01",
+          "lexical": 0.5084745762711864,
+          "semantic": 0.8,
+          "score": 0.6105084745762712
+        },
+        {
+          "id": "S10",
+          "lexical": 0,
+          "semantic": 0.6666666666666666,
+          "score": 0.2333333333333333
+        },
+        {
+          "id": "S13",
+          "lexical": 0,
+          "semantic": 0.6666666666666666,
+          "score": 0.2333333333333333
+        },
+        {
+          "id": "S16",
+          "lexical": 0.046511627906976744,
+          "semantic": 0.4,
+          "score": 0.17023255813953486
+        },
+        {
+          "id": "S02b",
+          "lexical": 0,
+          "semantic": 0.4,
+          "score": 0.13999999999999999
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        },
+        {
+          "id": "S15",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "query": "S02b",
+      "relevant": [
+        "S16",
+        "S13",
+        "S15"
+      ],
+      "task": "theme",
+      "lexical": [
+        {
+          "id": "S01",
+          "lexical": 0,
+          "semantic": 0.3333333333333333,
+          "score": 0
+        },
+        {
+          "id": "S02",
+          "lexical": 0,
+          "semantic": 0.4,
+          "score": 0
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        },
+        {
+          "id": "S10",
+          "lexical": 0,
+          "semantic": 0.2857142857142857,
+          "score": 0
+        },
+        {
+          "id": "S13",
+          "lexical": 0,
+          "semantic": 0.5714285714285714,
+          "score": 0
+        },
+        {
+          "id": "S15",
+          "lexical": 0,
+          "semantic": 0.4,
+          "score": 0
+        },
+        {
+          "id": "S16",
+          "lexical": 0,
+          "semantic": 1,
+          "score": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "S16",
+          "lexical": 0,
+          "semantic": 1,
+          "score": 0.35
+        },
+        {
+          "id": "S13",
+          "lexical": 0,
+          "semantic": 0.5714285714285714,
+          "score": 0.19999999999999998
+        },
+        {
+          "id": "S02",
+          "lexical": 0,
+          "semantic": 0.4,
+          "score": 0.13999999999999999
+        },
+        {
+          "id": "S15",
+          "lexical": 0,
+          "semantic": 0.4,
+          "score": 0.13999999999999999
+        },
+        {
+          "id": "S01",
+          "lexical": 0,
+          "semantic": 0.3333333333333333,
+          "score": 0.11666666666666665
+        },
+        {
+          "id": "S10",
+          "lexical": 0,
+          "semantic": 0.2857142857142857,
+          "score": 0.09999999999999999
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "query": "S13",
+      "relevant": [
+        "S02b",
+        "S16",
+        "S15"
+      ],
+      "task": "theme",
+      "lexical": [
+        {
+          "id": "S15",
+          "lexical": 0.07692307692307693,
+          "semantic": 0.6666666666666666,
+          "score": 0.07692307692307693
+        },
+        {
+          "id": "S16",
+          "lexical": 0.05405405405405406,
+          "semantic": 0.5714285714285714,
+          "score": 0.05405405405405406
+        },
+        {
+          "id": "S10",
+          "lexical": 0.041666666666666664,
+          "semantic": 0.75,
+          "score": 0.041666666666666664
+        },
+        {
+          "id": "S01",
+          "lexical": 0.03773584905660377,
+          "semantic": 0.5714285714285714,
+          "score": 0.03773584905660377
+        },
+        {
+          "id": "S02",
+          "lexical": 0,
+          "semantic": 0.6666666666666666,
+          "score": 0
+        },
+        {
+          "id": "S02b",
+          "lexical": 0,
+          "semantic": 0.5714285714285714,
+          "score": 0
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "S10",
+          "lexical": 0.041666666666666664,
+          "semantic": 0.75,
+          "score": 0.2895833333333333
+        },
+        {
+          "id": "S15",
+          "lexical": 0.07692307692307693,
+          "semantic": 0.6666666666666666,
+          "score": 0.2833333333333333
+        },
+        {
+          "id": "S16",
+          "lexical": 0.05405405405405406,
+          "semantic": 0.5714285714285714,
+          "score": 0.23513513513513512
+        },
+        {
+          "id": "S02",
+          "lexical": 0,
+          "semantic": 0.6666666666666666,
+          "score": 0.2333333333333333
+        },
+        {
+          "id": "S01",
+          "lexical": 0.03773584905660377,
+          "semantic": 0.5714285714285714,
+          "score": 0.22452830188679243
+        },
+        {
+          "id": "S02b",
+          "lexical": 0,
+          "semantic": 0.5714285714285714,
+          "score": 0.19999999999999998
+        },
+        {
+          "id": "S07",
+          "lexical": 0,
+          "semantic": 0,
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "control": {
+    "a": "向命汝弟分封其地已十数年以省观风俗慰劳秦民",
+    "b": "以省观风俗慰劳秦民向命汝弟分封其地已十数年",
+    "matches": [
+      {
+        "text": "向命汝弟分封其地已十数年",
+        "a": [
+          0,
+          12
+        ],
+        "b": [
+          9,
+          21
+        ],
+        "rawA": [
+          0,
+          12
+        ],
+        "rawB": [
+          9,
+          21
+        ]
+      },
+      {
+        "text": "以省观风俗慰劳秦民",
+        "a": [
+          12,
+          21
+        ],
+        "b": [
+          0,
+          9
+        ],
+        "rawA": [
+          12,
+          21
+        ],
+        "rawB": [
+          0,
+          9
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "lexical": {
+      "recallAt3": 0.6666666666666666,
+      "mrr": 0.8
+    },
+    "hybrid": {
+      "recallAt3": 0.8333333333333333,
+      "mrr": 0.875
+    },
+    "annotation": "assistant_provisional_same_case_development"
+  },
+  "tests": [
+    {
+      "name": "distance",
+      "pass": true
+    },
+    {
+      "name": "reconstruct",
+      "pass": true
+    },
+    {
+      "name": "offsets",
+      "pass": true
+    },
+    {
+      "name": "variants",
+      "pass": true
+    },
+    {
+      "name": "meaningful variant",
+      "pass": true
+    },
+    {
+      "name": "punctuation",
+      "pass": true
+    },
+    {
+      "name": "unicode",
+      "pass": true
+    },
+    {
+      "name": "empty",
+      "pass": true
+    },
+    {
+      "name": "reorder",
+      "pass": true
+    },
+    {
+      "name": "prefix shift",
+      "pass": true
+    },
+    {
+      "name": "repeated block",
+      "pass": true
+    },
+    {
+      "name": "self exclusion",
+      "pass": true
+    },
+    {
+      "name": "parallel top1",
+      "pass": true
+    },
+    {
+      "name": "HTML escaping",
+      "pass": true
+    }
+  ]
+}
